@@ -9,6 +9,7 @@ function filterEvenNumbers(numbers: number[]){
 
 
 
+
 // problem: 02
 function reverseString(str: string){
     return str.split("").reverse().join("");
@@ -40,7 +41,9 @@ function getProperty<T>(obj: T, key: keyof T) {
   return obj[key];
 }
 
-const person = { name: "Al Amin", age: 20 };
+
+
+
 
 
 
@@ -56,18 +59,12 @@ interface Book {
     publishedYear: number;
 }
 
-const myBook ={
-    title: "TypeScript Guide",
-    author: "Al Amin",
-    publishedYear: 2021,
-}
 
 const toggleReadStatus = (input: Book) => {
     return {
         ...input,
-        isRead:true,
-        
-    }
+        isRead: true
+    } as Book & { isRead: boolean };
 };
 
 
@@ -78,6 +75,7 @@ const toggleReadStatus = (input: Book) => {
 class Person {
     name: string;
     age: number;
+
     constructor(n: string, a: number) {
         this.name = n;
         this.age = a;
@@ -92,13 +90,13 @@ class Student extends Person {
         this.grade = g;
     }
 
-    getDetails() {
+    getDetails(): string {
         return `Name: ${this.name}, Age: ${this.age}, Grade: ${this.grade}`;
     }
 }
 
 
-const student1 = new Student("Al Amin", 21, "Computer Science");
+
 
 
 
