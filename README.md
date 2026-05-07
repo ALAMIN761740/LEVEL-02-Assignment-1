@@ -25,12 +25,7 @@ This repository contains solutions for TypeScript & OOP assignment including bas
 
 
 
-## 📌 Rules Followed
 
-- All functions follow exact naming
-- No unnecessary console logs in final code
-- Clean and readable TypeScript code
-- Blogs written in Markdown format
 
 
 
